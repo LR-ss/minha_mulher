@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffd6e7" />
+  <title>Feliz Dia dos Namorados, Iris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="hearts" aria-hidden="true" id="hearts"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>Feliz Dia dos Namorados</span>
+    </div>
+    <div class="topbar-right">
+      <span class="topbar-pill" id="slideCounter">1 / 9</span>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="slides" id="slides" aria-label="Apresentação romântica">
+      <!-- Slide 1 -->
+      <article class="slide slide-hero active" data-title="Abertura">
+        <div class="hero-card glass">
+          <p class="eyebrow">Para Iris, com amor</p>
+          <h1>Feliz Dia dos Namorados</h1>
+          <p class="hero-copy">
+            Desde <strong>05/04/2026</strong>, minha vida ficou mais leve, mais bonita e muito mais especial.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="startBtn">Abrir surpresa</button>
+            <button class="btn btn-secondary" data-goto="1">Começar pelo começo</button>
+          </div>
+          <p class="mini-note">Deslize para a direita no celular ou use as setas.</p>
+        </div>
+      </article>
+
+      <!-- Slide 2 -->
+      <article class="slide" data-title="Nossa história">
+        <div class="panel glass">
+          <div class="panel-head">
+            <p class="eyebrow">Capítulo 1</p>
+            <h2>Onde tudo começou</h2>
+          </div>
+          <div class="story-grid">
+            <div class="story-text">
+              <p>
+                No dia <strong>05 de abril de 2026</strong>, uma conversa simples virou o começo de algo que eu vou
+                guardar com carinho.
+              </p>
+              <p>
+                Eu não sabia naquele momento, mas você já estava deixando meus dias mais bonitos.
+              </p>
+              <p>
+                Agora essa história continua aqui, em forma de slides, fotos, lembranças e um pouco do que eu sinto por
+                você.
+              </p>
+            </div>
+            <div class="story-photo">
+              <div class="photo-frame">
+                <img src="fotos/foto1.jpeg" alt="Foto de vocês"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+                <div class="photo-placeholder">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 3 -->
+      <article class="slide" data-title="Linha do tempo">
+        <div class="panel glass">
+          <div class="panel-head">
+            <p class="eyebrow">Capítulo 2</p>
+            <h2>Linha do tempo</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-badge">1</div>
+              <div>
+                <h3>05/04/2026</h3>
+                <p>Quando tudo começou a ficar diferente.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-badge">2</div>
+              <div>
+                <h3>Primeiras risadas</h3>
+                <p>Quando conversar com você virou um momento especial.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-badge">3</div>
+              <div>
+                <h3>Mais perto</h3>
+                <p>Quando eu percebi que queria você por perto sempre.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-badge">4</div>
+              <div>
+                <h3>Hoje</h3>
+                <p>Eu sigo feliz por estar escrevendo isso com você.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 4 -->
+      <article class="slide" data-title="O que eu amo">
+        <div class="panel glass">
+          <div class="panel-head">
+            <p class="eyebrow">Capítulo 3</p>
+            <h2>O que eu amo em você</h2>
+            <p class="subtle">Toque em uma foto para abrir a mensagem.</p>
+          </div>
+          <div class="love-grid">
+            <button class="love-card" data-photo="fotos/foto2.jpeg" data-title="Seu sorriso"
+              data-message="Seu sorriso é o tipo de coisa que muda o clima do meu dia inteiro.">
+              <img src="fotos/foto2.jpeg" alt="Seu sorriso"
+                onerror="this.style.display='none'; this.parentElement.classList.add('no-image')">
+              <div class="love-fallback">S</div>
+              <span>Seu sorriso</span>
+            </button>
+            <button class="love-card" data-photo="fotos/foto3.jpeg" data-title="Seu olhar"
+              data-message="Seu olhar tem um jeito calmo de me fazer querer ficar.">
+              <img src="fotos/foto3.jpeg" alt="Seu olhar"
+                onerror="this.style.display='none'; this.parentElement.classList.add('no-image')">
+              <div class="love-fallback">I</div>
+              <span>Seu olhar</span>
+            </button>
+            <button class="love-card" data-photo="fotos/foto4.jpeg" data-title="Seu jeito"
+              data-message="Seu jeito é único, bonito e exatamente o que faz você ser você.">
+              <img src="fotos/foto4.jpeg" alt="Seu jeito"
+                onerror="this.style.display='none'; this.parentElement.classList.add('no-image')">
+              <div class="love-fallback">R</div>
+              <span>Seu jeito</span>
+            </button>
+            <button class="love-card" data-photo="fotos/foto5.jpeg" data-title="Sua companhia"
+              data-message="Sua companhia é uma das minhas partes favoritas dos dias bons.">
+              <img src="fotos/foto5.jpeg" alt="Sua companhia"
+                onerror="this.style.display='none'; this.parentElement.classList.add('no-image')">
+              <div class="love-fallback">I</div>
+              <span>Sua companhia</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 5 -->
+      <article class="slide" data-title="Galeria">
+        <div class="panel glass">
+          <div class="panel-head">
+            <p class="eyebrow">Capítulo 4</p>
+            <h2>Galeria de lembranças</h2>
+            <p class="subtle">Role as fotos ou toque para ampliar.</p>
+          </div>
+          <div class="gallery" id="gallery">
+            <button class="gallery-card" data-photo="fotos/foto1.jpeg"
+              data-caption="Uma lembrança que vale muito para mim.">
+              <img src="fotos/foto1.jpeg" alt="Foto 1"
+                onerror="this.style.display='none'; this.parentElement.classList.add('empty')">
+              <span>Foto 1</span>
+            </button>
+            <button class="gallery-card" data-photo="fotos/foto2.jpeg"
+              data-caption="Quando um instante vira memória favorita.">
+              <img src="fotos/foto2.jpeg" alt="Foto 2"
+                onerror="this.style.display='none'; this.parentElement.classList.add('empty')">
+              <span>Foto 2</span>
+            </button>
+            <button class="gallery-card" data-photo="fotos/foto3.jpeg"
+              data-caption="Você deixa qualquer cena mais bonita.">
+              <img src="fotos/foto3.jpeg" alt="Foto 3"
+                onerror="this.style.display='none'; this.parentElement.classList.add('empty')">
+              <span>Foto 3</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 6 -->
+      <article class="slide" data-title="Tempo juntos">
+        <div class="panel glass">
+          <div class="panel-head">
+            <p class="eyebrow">Capítulo 5</p>
+            <h2>O tempo que já virou carinho</h2>
+          </div>
+          <div class="counter-card">
+            <p class="counter-label">Desde 05/04/2026</p>
+            <div class="counter" id="counter">
+              <div><strong id="days">0</strong><span>dias</span></div>
+              <div><strong id="hours">0</strong><span>horas</span></div>
+              <div><strong id="minutes">0</strong><span>min</span></div>
+              <div><strong id="seconds">0</strong><span>seg</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 7 -->
+      <article class="slide" data-title="Carta">
+        <div class="panel glass letter-panel">
+          <div class="panel-head">
+            <p class="eyebrow">Capítulo 6</p>
+            <h2>Uma carta para você</h2>
+          </div>
+          <div class="letter">
+            <p>Irís,</p>
+            <p>
+              talvez eu não consiga colocar em palavras tudo o que você significa para mim, mas eu queria tentar deixar
+              isso guardado em um lugar bonito.
+            </p>
+            <p>
+              desde que você apareceu na minha história, muita coisa ficou mais leve. Eu sorrio mais, penso em nós com
+              mais carinho e imagino quantos momentos ainda vamos viver.
+            </p>
+            <p>
+              obrigado por ser você: linda, especial, forte e cheia de detalhes que me fazem gostar ainda mais de cada
+              parte sua.
+            </p>
+            <p class="signature">com amor, Lucas</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 8 -->
+      <article class="slide" data-title="Secreto">
+        <div class="panel glass">
+          <div class="panel-head">
+            <p class="eyebrow">Slide secreto</p>
+            <h2>Uma palavrinha especial</h2>
+            <p class="subtle">Digite a senha para liberar a surpresa.</p>
+          </div>
+          <div class="secret-box">
+            <input id="secretInput" type="text" placeholder="digite a palavra secreta" autocomplete="off" />
+            <button class="btn btn-primary" id="unlockBtn">Abrir surpresa secreta</button>
+            <p class="hint">Sugestão: uma palavra carinhosa.</p>
+          </div>
+          <div class="secret-reveal hidden" id="secretReveal">
+            <h3>Você encontrou meu segredo ❤️</h3>
+            <p>
+              Não importa quantos dias passem. Eu sempre vou guardar você com carinho no meu coração.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 9 -->
+      <article class="slide final-slide" data-title="Final">
+        <div class="final-card glass">
+          <p class="eyebrow">Final</p>
+          <h2>Feliz Dia dos Namorados, Iris</h2>
+          <p>
+            Eu fiquei muito feliz por ter encontrado você.
+            <br />
+            Hoje, amanhã e em todos os dias que vierem, eu quero continuar do seu lado.
+          </p>
+          <button class="btn btn-primary" id="loveBtn">Eu te amo</button>
+        </div>
+      </article>
+    </section>
+
+    <div class="nav-shell" aria-label="Navegação do slideshow">
+      <button class="nav-arrow" id="prevBtn" aria-label="Slide anterior">‹</button>
+      <div class="dots" id="dots"></div>
+      <button class="nav-arrow" id="nextBtn" aria-label="Próximo slide">›</button>
+    </div>
+  </main>
+
+  <div class="modal hidden" id="photoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-card glass">
+      <button class="modal-close" id="closeModal" aria-label="Fechar">×</button>
+      <img id="modalImage" alt="" />
+      <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
